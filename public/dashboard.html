@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureCloud | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+
+<body>
+
+    <aside class="sidebar">
+        <h2><i class="fas fa-cloud"></i> SecureCloud</h2>
+
+        <nav>
+            <a href="dashboard.html" class="active">
+                <i class="fas fa-house"></i> Dashboard
+            </a>
+
+            <a href="my_files.html">
+                <i class="fas fa-folder"></i> My Files
+            </a>
+
+            <a href="shared_files.html">
+                <i class="fas fa-share-nodes"></i> Shared Files
+            </a>
+
+            <a href="my_files.html#upload">
+                <i class="fas fa-upload"></i> Upload File
+            </a>
+
+            <a href="login.html">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to your secure cloud storage</p>
+            </div>
+
+            <div class="profile">
+                <i class="fas fa-user-circle"></i> User
+            </div>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <i class="fas fa-file blue"></i>
+                <h3>Total Files</h3>
+                <h2 id="totalFiles">0</h2>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-share-alt green"></i>
+                <h3>Shared Files</h3>
+                <h2 id="sharedCount">0</h2>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-database orange"></i>
+                <h3>Storage Used</h3>
+                <h2 id="storageUsed">0 MB</h2>
+            </div>
+
+        </section>
+
+        <section class="upload-box">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <h2>Upload Your Files</h2>
+            <p>Store and manage your files securely.</p>
+
+            <button onclick="location.href='my_files.html#upload'">
+                <i class="fas fa-plus"></i> Upload File
+            </button>
+        </section>
+
+        <section class="file-section">
+            <h2>Recent Files</h2>
+            <div id="recentFiles">No files uploaded yet.</div>
+
+            <br>
+
+            <button onclick="location.href='my_files.html'">
+                View All Files
+            </button>
+        </section>
+
+    </main>
+
+    <script src="js/common.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
